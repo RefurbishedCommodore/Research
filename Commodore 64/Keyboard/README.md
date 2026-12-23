@@ -11,9 +11,8 @@
 
 </div>
 
-Both the multimeter, and the multimeter probes, are sourced from AliExpress. Links to these are listed below.
+For more information about the multimeter, and the multimeter probes, please check links as listed below.
 
 - [Multimeter](https://zotektools.com/?lm1/37.html)
-
 - [Multimeter probes](https://www.aliexpress.com/item/1005012236171514.html)
 
