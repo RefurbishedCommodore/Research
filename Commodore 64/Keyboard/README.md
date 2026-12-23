@@ -6,8 +6,8 @@
     
 | Description | Manufactor | Model | Note |
 |:----------:|:----------:|:----------:|:----------:|
-| Multimeter | Fuzzr | P17B+ | |
-| Multimeter probes |  | XZZ XINZHIZAO P2 | |
+| Multimeter | Zoyi | ZT-203S | Open OSC Firmware: 0.23.32 |
+| Multimeter probes | XZZ | P2 | |
 
 </div>
 
