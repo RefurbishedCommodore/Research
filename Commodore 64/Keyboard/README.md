@@ -7,7 +7,7 @@
 | Description | Manufactor | Model | Note |
 |:----------:|:----------:|:----------:|:----------:|
 | Multimeter | Zoyi | ZT-203S | Open OSC Firmware: 0.23.32 |
-| Multimeter probes | XZZ | P2 | |
+| Multimeter probes | XZZ | P2 | Internal resistance: 0.03 Ω |
 
 </div>
 
