@@ -20,8 +20,10 @@ To measure the key press resistance a simple test is set up like the illustratio
     
 | Description | Manufactor | Model | Note |
 |:----------:|:----------:|:----------:|:----------:|
-| Multimeter | Zoyi | ZT-203S | Open OSC Firmware: 0.23.32 |
+| Multimeter | Zoyi | ZT-703S | Open OSC Firmware: 0.23.32 with logging capability |
 | Multimeter probes | XZZ | P2 | Internal resistance: 0.03 Ω |
+| Dupont cables |  |  | Internal resistance: TBD Ω |
+
 
 </div>
 
@@ -38,8 +40,25 @@ The two Dupont wires are connected to the C64 keyboard connector according to th
     <img src="Images/Setup_02.gif" alt="Description" width="500">
 </p>
 
-From the keyboard matrix we can see that the key "A" is associated with CIA bit #1 on PORT A, and with bit #2 on PORT B. With this information we can then check which pin on the C64 keyboard connector these bits are associated with ([credits](https://ist.uwaterloo.ca/~schepers/MJK/keyboard_int.html)).
+From the keyboard matrix we can see that the key "A" is associated with CIA bit #1 on PORT A (COL), and with bit #2 on PORT B (ROW). With this information we can then check which pin on the C64 keyboard connector these bits are associated with ([credits](https://ist.uwaterloo.ca/~schepers/MJK/keyboard_int.html)).
 
 <p align="center">
-    <img src="Images/Setup_03.gif" alt="Description" width="500">
+    <img src="Images/Setup_03.gif" alt="Description" width="700">
 </p>
+
+So, for the "A" key we can see that it is connected to pin #19 (bit #1 PORT A) and pin #10 (bit #2 PORT B) on the C64 keyboard connector.
+
+In the table below the test points that are used in this measurement are listed.
+
+<div align="center">
+    
+| Key | Connector pin PORT A | Connector pin PORT B |
+|:----------:|:----------:|:----------:|
+| "A" | 19 | 10 |
+| "S" |  19 | 7  |
+| "D" |  18 | 10  |
+| "F" |  18 | 7 |
+| "W" | 10   | 11 |
+| "G" |  17  |  10 |
+
+</div>
