@@ -34,5 +34,7 @@ For more information about the multimeter, and the multimeter probes, please che
 
 The two Dupont wires are connected to the C64 keyboard connector according to the keyboard matrix shown below ([credits](https://ist.uwaterloo.ca/~schepers/MJK/keyboard_int.html))
 
-
+<p align="center">
+    <img src="Images/Setup_02.gif" alt="Description" width="800">
+</p>
 
