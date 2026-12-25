@@ -35,6 +35,11 @@ For more information about the multimeter, and the multimeter probes, please che
 The two Dupont wires are connected to the C64 keyboard connector according to the keyboard matrix shown below ([credits](https://ist.uwaterloo.ca/~schepers/MJK/keyboard_int.html))
 
 <p align="center">
-    <img src="Images/Setup_02.gif" alt="Description" width="800">
+    <img src="Images/Setup_02.gif" alt="Description" width="500">
 </p>
 
+From the keyboard matrix we can see that the key "A" is associated with CIA bit #1 on PORT A, and with bit #2 on PORT B. With this information we can then check which pin on the C64 keyboard connector these bits are associated with ([credits](https://ist.uwaterloo.ca/~schepers/MJK/keyboard_int.html)).
+
+<p align="center">
+    <img src="Images/Setup_03.gif" alt="Description" width="500">
+</p>
