@@ -1,4 +1,11 @@
-# Resistance measurements
+# Key press resistance measurements
+
+## Test setup
+
+To measure the key press resistance a simple test is set up like the illustration below. The keyboard connector is removed from the Commodore 64, and instead the keyboard connector is used for measuring the resistance when a key is pressed with a multimeter. To avoid damaging the the female keyboard connector, and to streamline the test process, two Dupont cables are used to interface the multimeter and the keyboard connector.
+
+
+
 
 ## Test equipment
 
