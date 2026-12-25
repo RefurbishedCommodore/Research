@@ -11,7 +11,7 @@ To measure the key press resistance a simple test is set up like the illustratio
 
 ## Test equipment
 
-<div align="left">
+<div align="center">
     
 | Description | Manufactor | Model | Note |
 |:----------:|:----------:|:----------:|:----------:|
