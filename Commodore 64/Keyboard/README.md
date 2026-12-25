@@ -20,7 +20,7 @@ To measure the key press resistance a simple test is set up like the illustratio
     
 | Description | Manufactor | Model | Note |
 |:----------:|:----------:|:----------:|:----------:|
-| Multimeter | Zoyi | ZT-703S | Open OSC Firmware: 0.23.32 with logging capability |
+| Multimeter | Zoyi | ZT-703S | Open OSC Firmware: 0.23.32<BR>REL disabled<BR>Logging enabled |
 | Multimeter probes | XZZ | P2 | Internal resistance: 0.03 Ω |
 | Dupont cables |  |  | Internal resistance: TBD Ω |
 
