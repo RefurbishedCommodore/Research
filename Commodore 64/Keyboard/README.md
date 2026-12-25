@@ -1,17 +1,16 @@
 # Key press resistance measurements
 
-The purpose of this research is to measure the resistance when certain keys are pressed on the Commodore 64 keyboard. The keys that will be measured are "S", "D", "F", "A", "W" and "G". 
-
-The most useful keys would be S, D, F, A, W and G. A few readings for each key, releasing and pressing it again with normal typing pressure, would help us understand both the resistance and its variation. It would also help to note the resistance shown when the meter leads are shorted together.
-
+The purpose of this research is to measure the resistance when certain keys on the Commodore 64 keyboard are pressed. The keys that will be measured are "S", "D", "F", "A", "W" and "G". 
 
 ## Test setup
 
-To measure the key press resistance a simple test is set up like the illustration below. The keyboard connector is removed from the Commodore 64, and instead the keyboard connector is used for measuring the resistance when a key is pressed with a multimeter. To avoid damaging the the female keyboard connector, and to streamline the test process, two Dupont cables are used to interface the multimeter and the keyboard connector.
+To measure the key press resistance a simple test is set up like the illustration below (**NOTE:** In the illustration below the resistance of the "A" key is measured). The keyboard connector is removed from the Commodore 64, and instead the keyboard connector is used for measuring the resistance when a key is pressed with a multimeter. To avoid damaging the the female keyboard connector, and to streamline the test process, two Dupont cables are used to interface the multimeter and the keyboard connector.
 
 <p align="center">
     <img src="Images/Setup_01.png" alt="Description" width="800">
 </p>
+
+20 readings for each key are done, releasing and pressing it again with normal typing pressure.
 
 **DISCLAIMER:** Measuring the correct resistance from key presses on the Commodore 64 is not straightforward. For each key press the downward force will change slightly (as this is done manually) creating a slightly difference in resistance. Also, it takes time for the multimeter to settle on the measured value. Nevertheless, the readings should bring information on the boundaries (maximum and minimum) - and also the mean value - of normal key presses on the Commodore 64. 
 
@@ -30,4 +29,10 @@ For more information about the multimeter, and the multimeter probes, please che
 
 - [Multimeter](https://zotektools.com/?lm1/37.html)
 - [Multimeter probes](https://www.aliexpress.com/item/1005012236171514.html)
+
+## Test points
+
+The two Dupont wires are connected to the C64 keyboard connector according to the keyboard matrix shown below ([credits](https://ist.uwaterloo.ca/~schepers/MJK/keyboard_int.html))
+
+
 
