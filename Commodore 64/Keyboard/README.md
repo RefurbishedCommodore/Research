@@ -65,9 +65,21 @@ In the table below the test points that are used in this measurement are listed.
 
 # Logging sessions
 
+In the table below the logging sessions, in CSV format, containing the measurements can be downloaded.
+
+**INFORMATION:**
+
+- The ZIP file contains a log file for each individual key ("A","S","D","F","W" and "G")
+- For each CSV log file the following applies:
+  - The key is pressed 20 times with a short pause between each key press
+  - Between each key press the measured value is "OL" (Open Line)
+  - At the end of the 20 key presses, the key is held down firmly until the reading settles. This will be lowest Ohms value each key will give.
+
+
+
 <div align="center">
     
-| Serial No. | Model | Log files |
+| Keyboard Serial No. | Keyboard Model | Log files (CSV) |
 |:----------:|:----------:|:----------:|
 | 17830803 | 326166-02 | [Download](https://github.com/RefurbishedCommodore/Research/blob/main/Commodore%2064/Keyboard/Logs/SerNo_17830803.zip) |
 
