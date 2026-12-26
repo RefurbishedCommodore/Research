@@ -69,7 +69,7 @@ In the table below the test points that are used in this measurement are listed.
     
 | Serial No. | Model | Log files |
 |:----------:|:----------:|:----------:|
-| 17830803 | 326166-02 |  |
+| 17830803 | 326166-02 | [Download](https://github.com/RefurbishedCommodore/Research/blob/main/Commodore%2064/Keyboard/Logs/SerNo_17830803.zip) |
 
 </div>
 
