@@ -62,3 +62,14 @@ In the table below the test points that are used in this measurement are listed.
 | "G" |  17  |  10 |
 
 </div>
+
+# Logging sessions
+
+<div align="center">
+    
+| Serial No. | Model | Log files |
+|:----------:|:----------:|:----------:|
+| 17830803 | 326166-02 |  |
+
+</div>
+
