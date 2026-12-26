@@ -58,7 +58,7 @@ In the table below the test points that are used in this measurement are listed.
 | "S" |  19 | 7  |
 | "D" |  18 | 10  |
 | "F" |  18 | 7 |
-| "W" | 10   | 11 |
+| "W" | 19   | 11 |
 | "G" |  17  |  10 |
 
 </div>
