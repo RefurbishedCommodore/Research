@@ -85,7 +85,7 @@ In the table below the logging sessions, in CSV format, containing the measureme
 | Keyboard Serial No. | Keyboard Model | Log files (CSV) |
 |:----------:|:----------:|:----------:|
 | 17830803 | 326166-02 | [Download](https://github.com/RefurbishedCommodore/Research/blob/main/Commodore%2064/Keyboard/Logs/SerNo_17830803.zip) |
-| 50900610 | 326166-04 | [Download](https://github.com/RefurbishedCommodore/Research/blob/main/Commodore%2064/Keyboard/Logs/SerNo_17830803.zip) |
+| 50900610 | 326166-04 | [Download](https://github.com/RefurbishedCommodore/Research/blob/main/Commodore%2064/Keyboard/Logs/SerNo_50900610.zip) |
 
 </div>
 
