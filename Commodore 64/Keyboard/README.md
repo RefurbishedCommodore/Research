@@ -21,11 +21,14 @@ To measure the key press resistance a simple test is set up like the illustratio
 | Description | Manufactor | Model | Note |
 |:----------:|:----------:|:----------:|:----------:|
 | Multimeter | Zoyi | ZT-703S | Open OSC Firmware: 0.23.32<BR>REL disabled<BR>Logging enabled |
-| Multimeter probes | XZZ | P2 | Internal resistance: 0.03 Ω |
-| Dupont cables |  |  | Internal resistance: TBD Ω |
-
+| Multimeter probes | XZZ | P2 | Internal resistance: 0.03 Ω (*) |
+| Dupont cables |  |  | Internal resistance: 0.08 Ω (**) |
 
 </div>
+
+(*) The measured resistance varies. This is due to the multimeter(s) used noe being able, or calibrated, to such fine low resistance values. Measuring the resistance with the Zoyi ZT-703S multimeter the readings varies from 0.00 - 0.03 Ω. With the Fuzzr FR17B+ the read value is 0.0 Ω. The Zoyi ZT-703S has a 25 counts multimeter, and the Fuzzr FR17B+ has a 6500 count meter. 
+
+(**) The internal resistance from the Dupont cables is the sum of both two cables in series. The measurement is done connecting the two Dupont cables together, and then using the P2 probes to measure the resistance with the Zoyi ZT-703S multimeter. Note that 0.03 Ω are subtracted from the readings (due to the internal resistance of the P2 probes). 
 
 For more information about the multimeter, and the multimeter probes, please check links as listed below.
 
